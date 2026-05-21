@@ -1,0 +1,262 @@
+/* Custom Bootstrap overrides to match Starbucks theme */
+
+/* Override Bootstrap primary colors to match Starbucks green */
+:root {
+  --bs-primary: #1E3932;
+  --bs-primary-rgb: 30, 57, 50;
+  --bs-primary-light: #2D5016;
+  --bs-primary-dark: #0d1f1a;
+  
+  /* Secondary color (gold) */
+  --bs-secondary: #CBA258;
+  --bs-secondary-rgb: 203, 162, 88;
+  --bs-secondary-light: #D4B56A;
+  --bs-secondary-dark: #a8833d;
+  
+  /* Custom colors */
+  --bs-cream: #F5F0E8;
+  --bs-cream-light: #FAFAF8;
+  --bs-warm-gray: #E0DDD6;
+}
+
+/* Body defaults */
+body {
+  font-family: var(--font-sans, 'Inter', system-ui, -apple-system, sans-serif);
+  line-height: 1.6;
+  color: #1a1a1a;
+  background-color: var(--bs-cream-light);
+}
+
+/* Typography overrides */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif, 'Playfair Display', Georgia, serif);
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+/* Button overrides */
+.btn {
+  border-radius: 9999px;
+  font-weight: 700;
+  transition: all 0.2s ease-in-out;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--bs-primary-light);
+  border-color: var(--bs-primary-light);
+}
+
+.btn-secondary {
+  background-color: var(--bs-secondary);
+  border-color: var(--bs-secondary);
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background-color: var(--bs-secondary-dark);
+  border-color: var(--bs-secondary-dark);
+}
+
+.btn-outline-primary {
+  color: var(--bs-primary);
+  border-color: var(--bs-primary);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: white;
+}
+
+/* Form controls */
+.form-control,
+.form-select {
+  border-radius: 9999px;
+  border: 2px solid var(--bs-warm-gray);
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--bs-primary);
+  box-shadow: 0 0 0 0.25rem rgba(30, 57, 50, 0.15);
+}
+
+.form-control::placeholder {
+  color: #9ca3af;
+}
+
+/* Card overrides */
+.card {
+  border-radius: 1rem;
+  border: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+
+/* Navbar overrides */
+.navbar {
+  border-radius: 0;
+  padding: 0.5rem 1rem;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-family: var(--font-serif, 'Playfair Display', Georgia, serif);
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  border-radius: 0.75rem;
+  border: none;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  padding: 0.5rem;
+}
+
+.dropdown-item {
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  transition: all 0.15s ease;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background-color: var(--bs-cream);
+  color: var(--bs-primary);
+}
+
+/* Badge overrides */
+.badge {
+  border-radius: 9999px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.7rem;
+  padding: 0.35rem 0.75rem;
+}
+
+.bg-primary {
+  background-color: var(--bs-primary) !important;
+}
+
+.bg-secondary {
+  background-color: var(--bs-secondary) !important;
+}
+
+.text-primary {
+  color: var(--bs-primary) !important;
+}
+
+.text-secondary {
+  color: var(--bs-secondary) !important;
+}
+
+/* Alert overrides */
+.alert {
+  border-radius: 0.75rem;
+  border: none;
+}
+
+/* Modal overrides */
+.modal-content {
+  border-radius: 1rem;
+  border: none;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.modal-header {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 1.25rem 1.5rem;
+}
+
+.modal-footer {
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 1rem 1.5rem;
+}
+
+/* Table overrides */
+.table {
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.table thead th {
+  border-bottom: 2px solid var(--bs-warm-gray);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+/* List group */
+.list-group-item {
+  border: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 0.75rem 1rem;
+}
+
+.list-group-item:first-child {
+  border-top-left-radius: 0.75rem;
+  border-top-right-radius: 0.75rem;
+}
+
+.list-group-item:last-child {
+  border-bottom-left-radius: 0.75rem;
+  border-bottom-right-radius: 0.75rem;
+  border-bottom: none;
+}
+
+/* Container overrides */
+.container,
+.container-fluid,
+.container-lg,
+.container-md,
+.container-sm,
+.container-xl,
+.container-xxl {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 768px) {
+  .container,
+  .container-md {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .container,
+  .container-md,
+  .container-lg {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container,
+  .container-md,
+  .container-lg,
+  .container-xl {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+}

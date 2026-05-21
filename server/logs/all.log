@@ -1,0 +1,1072 @@
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mFailed to initialize database: Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-10 12:27:06"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mFailed to initialize database: Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-10 12:28:40"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mFailed to initialize database: Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-10 13:05:14"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-10 13:14:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-10 13:14:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-10 13:14:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-10 13:14:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-10 13:16:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-10 13:16:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-10 13:16:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-10 13:16:30"}
+{"ip":"::1","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mNotFoundError: Product not found\u001b[39m","method":"GET","stack":"NotFoundError: Product not found\n    at getProductById (file:///C:/Users/HOPE/OneDrive/Desktop/Starbucks-clone/server/controllers/productController.js:20:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-05-10 13:22:11","url":"/api/v1/products/categories"}
+{"ip":"::1","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mNotFoundError: Product not found\u001b[39m","method":"GET","stack":"NotFoundError: Product not found\n    at getProductById (file:///C:/Users/HOPE/OneDrive/Desktop/Starbucks-clone/server/controllers/productController.js:20:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-05-10 13:22:11","url":"/api/v1/products/categories"}
+{"ip":"::1","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mNotFoundError: Product not found\u001b[39m","method":"GET","stack":"NotFoundError: Product not found\n    at getProductById (file:///C:/Users/HOPE/OneDrive/Desktop/Starbucks-clone/server/controllers/productController.js:20:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-05-10 13:22:21","url":"/api/v1/products/categories"}
+{"ip":"::1","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mNotFoundError: Product not found\u001b[39m","method":"GET","stack":"NotFoundError: Product not found\n    at getProductById (file:///C:/Users/HOPE/OneDrive/Desktop/Starbucks-clone/server/controllers/productController.js:20:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-05-10 13:22:21","url":"/api/v1/products/categories"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-10 13:23:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-10 13:23:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-10 13:23:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-10 13:23:43"}
+{"ip":"::1","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mNotFoundError: Product not found\u001b[39m","method":"GET","stack":"NotFoundError: Product not found\n    at getProductById (file:///C:/Users/HOPE/OneDrive/Desktop/Starbucks-clone/server/controllers/productController.js:20:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-05-10 13:24:13","url":"/api/v1/products/categories"}
+{"ip":"::1","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mNotFoundError: Product not found\u001b[39m","method":"GET","stack":"NotFoundError: Product not found\n    at getProductById (file:///C:/Users/HOPE/OneDrive/Desktop/Starbucks-clone/server/controllers/productController.js:20:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-05-10 13:24:13","url":"/api/v1/products/categories"}
+{"ip":"::1","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mNotFoundError: Product not found\u001b[39m","method":"GET","stack":"NotFoundError: Product not found\n    at getProductById (file:///C:/Users/HOPE/OneDrive/Desktop/Starbucks-clone/server/controllers/productController.js:20:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-05-10 13:24:24","url":"/api/v1/products/categories"}
+{"ip":"::1","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mNotFoundError: Product not found\u001b[39m","method":"GET","stack":"NotFoundError: Product not found\n    at getProductById (file:///C:/Users/HOPE/OneDrive/Desktop/Starbucks-clone/server/controllers/productController.js:20:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-05-10 13:24:24","url":"/api/v1/products/categories"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-10 13:25:23"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-10 13:25:23"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-10 13:25:23"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-10 13:25:23"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-10 13:25:28"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-10 13:25:28"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-10 13:25:28"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-10 13:25:28"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-10 13:25:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-10 13:25:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-10 13:25:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-10 13:25:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-10 13:25:38"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-10 13:25:38"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-10 13:25:38"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-10 13:25:38"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-10 13:25:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-10 13:25:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-10 13:25:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-10 13:25:42"}
+{"ip":"::1","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mNotFoundError: Product not found\u001b[39m","method":"GET","stack":"NotFoundError: Product not found\n    at getProductById (file:///C:/Users/HOPE/OneDrive/Desktop/Starbucks-clone/server/controllers/productController.js:20:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-05-10 13:26:30","url":"/api/v1/products/categories"}
+{"ip":"::1","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mNotFoundError: Product not found\u001b[39m","method":"GET","stack":"NotFoundError: Product not found\n    at getProductById (file:///C:/Users/HOPE/OneDrive/Desktop/Starbucks-clone/server/controllers/productController.js:20:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-05-10 13:26:30","url":"/api/v1/products/categories"}
+{"ip":"::1","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mNotFoundError: Product not found\u001b[39m","method":"GET","stack":"NotFoundError: Product not found\n    at getProductById (file:///C:/Users/HOPE/OneDrive/Desktop/Starbucks-clone/server/controllers/productController.js:20:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-05-10 13:28:16","url":"/api/v1/products/categories"}
+{"ip":"::1","level":"\u001b[31merror\u001b[39m","message":"\u001b[31mNotFoundError: Product not found\u001b[39m","method":"GET","stack":"NotFoundError: Product not found\n    at getProductById (file:///C:/Users/HOPE/OneDrive/Desktop/Starbucks-clone/server/controllers/productController.js:20:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2026-05-10 13:28:16","url":"/api/v1/products/categories"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-10 13:28:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-10 13:28:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-10 13:28:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-10 13:28:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-10 14:01:00"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-10 14:01:00"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-10 14:01:00"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-10 14:01:00"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-10 14:04:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-10 14:04:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-10 14:04:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-10 14:04:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-10 14:10:23"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-10 14:10:23"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-10 14:10:23"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-10 14:10:23"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mFailed to initialize database: Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-10 14:11:54"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-10 14:12:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-10 14:12:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-10 14:12:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-10 14:12:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-11 11:09:38"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-11 11:09:38"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-11 11:09:38"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-11 11:09:38"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-11 11:10:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-11 11:10:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-11 11:10:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-11 11:10:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-12 11:19:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-12 11:19:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-12 11:19:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-12 11:19:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-12 12:02:12"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-12 12:02:12"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-12 12:02:12"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-12 12:02:12"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-12 12:05:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-12 12:05:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-12 12:05:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-12 12:05:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-12 12:06:11"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-12 12:06:11"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-12 12:06:11"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-12 12:06:11"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-12 12:07:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-12 12:07:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-12 12:07:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-12 12:07:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 11:22:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 11:22:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 11:22:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-13 11:22:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 11:22:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 11:22:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 11:22:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-13 11:22:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:17:25"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:17:25"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:17:25"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-13 12:17:25"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:24:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:24:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:24:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: https://localhost:5174\u001b[39m","timestamp":"2026-05-13 12:24:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:24:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:24:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:24:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: https://localhost:5174\u001b[39m","timestamp":"2026-05-13 12:24:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:25:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:25:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:25:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: https://localhost:5174\u001b[39m","timestamp":"2026-05-13 12:25:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:26:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:26:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:26:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: https://localhost:5174\u001b[39m","timestamp":"2026-05-13 12:26:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:32:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:32:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:32:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: https://localhost:5173\u001b[39m","timestamp":"2026-05-13 12:32:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: https://localhost:5173\u001b[39m","timestamp":"2026-05-13 12:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:33:36"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:33:36"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:33:36"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: https://localhost:5173\u001b[39m","timestamp":"2026-05-13 12:33:36"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:35:12"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:35:12"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:35:12"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: https://localhost:5173\u001b[39m","timestamp":"2026-05-13 12:35:12"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: https://localhost:5174/\u001b[39m","timestamp":"2026-05-13 12:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:41:05"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:41:05"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:41:05"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: https://localhost:5174/\u001b[39m","timestamp":"2026-05-13 12:41:05"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:41:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:41:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:41:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: https://localhost:5174/\u001b[39m","timestamp":"2026-05-13 12:41:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:42:01"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:42:01"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:42:01"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: https://localhost:5173\u001b[39m","timestamp":"2026-05-13 12:42:01"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:47:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:47:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:47:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: https://localhost:5173\u001b[39m","timestamp":"2026-05-13 12:47:49"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mFailed to initialize database: Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-13 12:49:00"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mFailed to initialize database: Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-13 12:51:36"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mFailed to initialize database: Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-13 12:52:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:56:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:56:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:56:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-13 12:56:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:58:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:58:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:58:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-13 12:58:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 12:59:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 12:59:11"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 12:59:11"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-13 12:59:11"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 13:04:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 13:04:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 13:04:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-13 13:04:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 13:05:05"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 13:05:05"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 13:05:05"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-13 13:05:05"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 13:05:14"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 13:05:14"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 13:05:14"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-13 13:05:14"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 13:09:55"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 13:09:55"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 13:09:55"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-13 13:09:55"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 13:10:25"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 13:10:25"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 13:10:25"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-13 13:10:25"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 13:15:47"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 13:15:47"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 13:15:47"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-13 13:15:47"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running at http://localhost:4000\u001b[39m","timestamp":"2026-05-13 13:16:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📊 API Version: v1\u001b[39m","timestamp":"2026-05-13 13:16:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🌍 Environment: development\u001b[39m","timestamp":"2026-05-13 13:16:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📡 CORS Origin: http://localhost:5173\u001b[39m","timestamp":"2026-05-13 13:16:09"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-13 13:36:51"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-13 13:37:06"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-13 13:37:11"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-13 13:37:19"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-13 13:37:25"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-13 13:37:34"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-13 13:38:31"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-13 13:38:49"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-13 13:38:54"}
+{"code":"ER_ACCESS_DENIED_ERROR","errno":1045,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed Access denied for user 'root'@'localhost' (using password: NO)\u001b[39m","sqlMessage":"Access denied for user 'root'@'localhost' (using password: NO)","sqlState":"28000","stack":"Error: Access denied for user 'root'@'localhost' (using password: NO)\n    at Packet.asError (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packets\\packet.js:788:17)\n    at ClientHandshake.execute (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\commands\\command.js:29:26)\n    at PoolConnection.handlePacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:552:34)\n    at PacketParser.onPacket (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:102:12)\n    at PacketParser.executeStart (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\packet_parser.js:75:16)\n    at Socket.<anonymous> (C:\\Users\\HOPE\\OneDrive\\Desktop\\Starbucks-clone\\server\\node_modules\\mysql2\\lib\\base\\connection.js:109:25)\n    at Socket.emit (node:events:524:28)\n    at addChunk (node:internal/streams/readable:561:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)\n    at Readable.push (node:internal/streams/readable:392:5)","timestamp":"2026-05-13 13:39:12"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-13 13:39:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-13 13:39:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-13 13:39:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-13 13:39:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-13 13:39:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-13 13:39:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-13 13:39:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-13 13:39:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-13 13:39:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-13 13:39:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-13 13:39:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-13 13:39:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-13 13:42:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-13 13:42:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-13 13:42:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-13 13:42:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-13 13:42:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-13 13:42:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-13 13:42:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-13 13:42:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-13 13:42:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-13 13:42:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-13 13:42:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-13 13:42:51"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-13 13:57:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-13 13:57:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-13 13:57:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-13 13:57:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-13 13:57:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-13 13:57:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-13 13:57:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-13 13:57:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-13 13:57:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-13 13:57:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-13 13:57:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-13 13:57:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-13 13:57:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-13 13:57:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-13 13:58:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-13 13:58:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-13 13:58:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-13 13:58:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-13 13:58:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-13 13:58:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-13 13:58:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-13 13:58:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-13 13:58:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-13 13:58:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-13 13:58:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-13 13:58:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-13 13:59:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-13 13:59:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-13 13:59:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-13 13:59:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-13 13:59:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-13 13:59:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-13 13:59:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-13 13:59:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-13 13:59:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-13 13:59:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-13 13:59:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-13 13:59:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-13 14:02:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-13 14:02:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-13 14:02:32"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-13 14:02:32"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-13 14:02:32"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-13 14:02:32"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-13 14:02:32"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-13 14:02:32"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-13 14:02:32"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-13 14:02:32"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-13 14:02:32"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-13 14:02:32"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-13 14:04:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-13 14:04:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-13 14:05:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-13 14:05:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-14 11:59:22"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-14 11:59:22"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-14 11:59:22"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-14 11:59:22"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-14 11:59:22"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-14 11:59:22"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-14 11:59:22"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-14 11:59:22"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-14 11:59:22"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-14 11:59:22"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-14 11:59:22"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-14 11:59:22"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-15 11:29:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-15 11:29:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-15 11:29:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-15 11:29:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-15 11:29:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-15 11:29:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-15 11:29:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-15 11:29:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-15 11:29:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-15 11:29:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-15 11:29:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-15 11:29:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-15 11:47:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-15 11:47:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-15 11:47:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-15 11:47:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-15 11:47:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-15 11:47:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-15 11:47:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-15 11:47:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-15 11:47:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-15 11:47:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-15 11:47:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-15 11:47:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-15 11:47:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-15 11:47:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-15 11:47:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-15 11:47:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-15 11:47:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-15 11:47:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-15 11:47:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-15 11:47:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-15 11:47:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-15 11:47:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-15 11:47:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-15 11:47:44"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-15 11:52:39"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-15 11:52:39"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-15 11:52:39"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-15 11:52:39"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-15 11:52:39"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-15 11:52:39"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-15 11:52:39"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-15 11:52:39"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-15 11:52:39"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-15 11:52:39"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-15 11:52:39"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-15 11:52:39"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-15 11:52:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-15 11:52:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-15 11:52:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-15 11:52:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-15 11:52:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-15 11:52:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-15 11:52:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-15 11:52:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-15 11:52:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-15 11:52:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-15 11:52:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-15 11:52:49"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-15 11:52:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-15 11:52:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-15 11:52:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-15 11:52:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-15 11:52:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-15 11:52:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-15 11:52:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-15 11:52:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-15 11:52:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-15 11:52:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-15 11:52:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-15 11:52:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-15 11:53:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-15 11:53:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-15 11:53:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-15 11:53:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-15 11:53:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-15 11:53:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-15 11:53:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-15 11:53:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-15 11:53:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-15 11:53:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-15 11:53:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-15 11:53:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-15 11:53:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-15 11:53:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-15 11:53:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-15 11:53:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-15 11:53:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-15 11:53:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-15 11:53:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-15 11:53:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-15 11:53:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-15 11:53:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-15 11:53:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-15 11:53:34"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-15 11:53:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-15 11:53:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-15 11:53:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-15 11:53:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-15 11:53:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-15 11:53:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-15 11:53:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-15 11:53:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-15 11:53:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-15 11:53:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-15 11:53:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-15 11:53:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-15 11:53:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-15 11:53:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-15 11:53:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-15 11:53:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-15 11:53:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-15 11:53:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-15 11:53:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-15 11:53:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-15 11:53:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-15 11:53:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-15 11:53:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-15 11:53:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-15 11:53:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-15 11:53:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-15 11:53:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-15 11:53:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-15 11:53:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-15 11:53:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-15 11:53:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-15 11:53:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-15 11:53:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-15 11:53:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-15 11:53:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-15 11:53:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 01:25:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 01:25:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 01:25:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 01:25:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 01:25:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 01:25:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 01:25:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 01:25:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 01:25:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 01:25:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 01:25:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 01:25:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 01:26:03"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 01:26:03"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 01:26:03"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 01:26:03"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 01:26:03"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 01:26:03"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 01:26:03"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 01:26:03"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 01:26:03"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 01:26:03"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 01:26:03"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 01:26:03"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 01:26:26"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 01:26:26"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 01:26:26"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 01:26:26"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 01:26:26"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 01:26:26"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 01:26:26"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 01:26:26"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 01:26:26"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 01:26:26"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 01:26:26"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 01:26:26"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 01:33:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 01:33:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 01:33:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 01:33:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 01:33:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 01:33:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 01:33:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 01:33:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 01:33:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 01:33:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 01:33:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 01:33:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 01:33:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 01:33:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 01:33:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 01:33:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 01:33:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 01:33:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 01:33:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 01:33:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 01:33:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 01:33:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 01:33:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 01:33:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 01:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 01:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 01:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 01:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 01:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 01:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 01:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 01:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 01:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 01:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 01:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 01:33:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 01:33:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 01:33:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 01:33:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 01:33:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 01:33:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 01:33:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 01:33:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 01:33:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 01:33:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 01:33:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 01:33:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 01:33:43"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 04:27:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 04:27:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 04:27:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 04:27:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 04:27:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 04:27:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 04:27:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 04:27:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 04:27:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 04:27:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 04:27:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 04:27:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 04:30:28"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 04:30:28"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 04:55:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 04:55:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 04:55:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 04:55:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 04:55:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 04:55:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 04:55:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 04:55:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 04:55:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 04:55:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 04:55:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 04:55:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 05:16:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 05:16:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 05:16:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 05:16:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 05:16:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 05:16:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 05:16:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 05:16:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 05:16:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 05:16:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 05:16:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 05:16:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 05:27:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 05:27:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 05:27:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 05:27:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 05:27:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 05:27:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 05:27:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 05:27:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 05:27:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 05:27:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 05:27:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 05:27:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 05:34:54"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 05:34:54"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 05:34:54"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 05:34:54"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 05:34:54"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 05:34:54"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 05:34:54"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 05:34:54"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 05:34:54"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 05:34:54"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 05:34:54"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 05:34:54"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 05:39:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 05:39:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 05:39:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 05:39:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 05:39:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 05:39:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 05:39:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 05:39:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 05:39:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 05:39:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 05:39:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 05:39:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 05:40:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 05:40:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 05:40:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 05:40:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 05:40:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 05:40:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 05:40:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 05:40:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 05:40:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 05:40:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 05:40:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 05:40:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 05:46:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 05:46:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 05:46:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 05:46:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 05:46:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 05:46:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 05:46:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 05:46:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 05:46:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 05:46:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 05:46:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 05:46:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-16 06:01:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-16 06:01:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-16 06:01:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-16 06:01:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-16 06:01:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-16 06:01:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-16 06:01:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-16 06:01:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-16 06:01:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-16 06:01:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-16 06:01:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-16 06:01:53"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-17 13:08:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-17 13:08:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-17 13:08:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-17 13:08:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-17 13:08:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-17 13:08:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-17 13:08:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-17 13:08:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-17 13:08:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-17 13:08:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-17 13:08:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-17 13:08:18"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-17 13:14:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-17 13:14:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-17 13:14:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-17 13:14:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-17 13:14:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-17 13:14:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-17 13:14:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-17 13:14:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-17 13:14:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-17 13:14:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-17 13:14:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-17 13:14:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-17 13:14:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-17 13:14:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-17 13:14:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-17 13:14:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-17 13:14:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-17 13:14:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-17 13:14:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-17 13:14:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-17 13:14:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-17 13:14:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-17 13:14:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-17 13:14:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-17 13:30:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-17 13:30:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-17 13:30:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-17 13:30:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-17 13:30:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-17 13:30:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-17 13:30:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-17 13:30:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-17 13:30:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-17 13:30:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-17 13:30:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-17 13:30:16"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-17 13:30:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-17 13:30:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-17 13:30:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-17 13:30:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-17 13:30:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-17 13:30:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-17 13:30:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-17 13:30:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-17 13:30:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-17 13:30:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-17 13:30:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-17 13:30:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-17 13:42:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-17 13:42:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-17 13:42:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-17 13:42:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-17 13:42:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-17 13:42:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-17 13:42:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-17 13:42:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-17 13:42:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-17 13:42:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-17 13:42:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-17 13:42:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-17 13:48:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-17 13:48:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-17 13:48:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-17 13:48:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-17 13:48:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-17 13:48:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-17 13:48:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-17 13:48:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-17 13:48:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-17 13:48:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-17 13:48:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-17 13:48:17"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-17 13:51:23"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-17 13:51:28"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-17 13:52:50"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-17 13:53:05"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-17 13:53:34"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-17 13:53:59"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mFailed to initialise database — aborting boot\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-17 13:53:59"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-17 13:57:24"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mFailed to initialise database — aborting boot\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-17 13:57:24"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-17 13:58:53"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-17 13:59:55"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mFailed to initialise database — aborting boot\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-17 13:59:55"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-17 14:00:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-17 14:00:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-17 14:00:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-17 14:00:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-17 14:00:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-17 14:00:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-17 14:00:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-17 14:00:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-17 14:00:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-17 14:00:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-17 14:00:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-17 14:00:15"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-17 14:01:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-17 14:01:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-17 14:10:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-17 14:10:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-17 14:10:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-17 14:10:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-17 14:10:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-17 14:10:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-17 14:10:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-17 14:10:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-17 14:10:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-17 14:10:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-17 14:10:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-17 14:10:59"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-17 14:11:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-17 14:11:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-17 14:11:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-17 14:11:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-17 14:11:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-17 14:11:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-17 14:11:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-17 14:11:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-17 14:11:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-17 14:11:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-17 14:11:27"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-17 14:11:27"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m❌  MySQL connection failed\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-18 12:06:05"}
+{"code":"ECONNREFUSED","fatal":true,"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mFailed to initialise database — aborting boot\u001b[39m","stack":"AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1139:18)\n    at afterConnectMultiple (node:net:1712:7)","timestamp":"2026-05-18 12:06:05"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-18 12:06:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-18 12:06:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-18 12:06:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-18 12:06:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-18 12:06:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-18 12:06:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-18 12:06:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-18 12:06:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-18 12:06:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-18 12:06:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-18 12:06:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-18 12:06:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Added missing column orders.delivery_name\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Added missing column orders.delivery_email\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Added missing column orders.delivery_address\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Added missing column orders.delivery_city\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Added missing column orders.delivery_zip\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-18 12:09:09"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-18 12:13:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-18 12:13:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-18 12:13:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-18 12:13:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-18 12:13:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-18 12:13:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-18 12:13:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-18 12:13:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-18 12:13:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-18 12:13:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-18 12:13:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-18 12:13:21"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-18 12:13:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-18 12:13:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-18 12:13:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-18 12:13:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-18 12:13:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-18 12:13:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-18 12:13:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-18 12:13:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-18 12:13:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-18 12:13:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-18 12:13:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-18 12:13:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-18 12:22:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-18 12:22:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-18 12:22:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-18 12:22:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-18 12:22:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-18 12:22:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-18 12:22:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-18 12:22:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-18 12:22:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-18 12:22:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-18 12:22:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-18 12:22:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-18 12:25:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-18 12:25:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-18 12:25:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-18 12:25:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-18 12:25:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-18 12:25:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-18 12:25:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-18 12:25:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-18 12:25:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-18 12:25:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-18 12:25:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-18 12:25:10"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mSIGINT received — shutting down gracefully…\u001b[39m","timestamp":"2026-05-18 12:57:36"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-18 12:58:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-18 12:58:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-18 12:58:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-18 12:58:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-18 12:58:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-18 12:58:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-18 12:58:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-18 12:58:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-18 12:58:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-18 12:58:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-18 12:58:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-18 12:58:17"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-19 06:18:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-19 06:18:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-19 06:18:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-19 06:18:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-19 06:18:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-19 06:18:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-19 06:18:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-19 06:18:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-19 06:18:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-19 06:18:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-19 06:18:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-19 06:18:29"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-19 06:21:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Added missing column orders.payment_intent_id\u001b[39m","timestamp":"2026-05-19 06:21:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-19 06:21:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-19 06:21:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-19 06:21:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-19 06:21:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-19 06:21:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-19 06:21:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-19 06:21:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-19 06:21:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-19 06:21:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-19 06:21:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-19 06:21:52"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-19 06:22:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Added missing index orders.idx_payment_intent\u001b[39m","timestamp":"2026-05-19 06:22:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-19 06:22:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-19 06:22:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-19 06:22:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-19 06:22:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-19 06:22:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-19 06:22:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-19 06:22:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-19 06:22:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-19 06:22:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-19 06:22:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-19 06:22:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mSIGINT received — shutting down gracefully…\u001b[39m","timestamp":"2026-05-19 06:27:24"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-19 06:28:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-19 06:28:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-19 06:28:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-19 06:28:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-19 06:28:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-19 06:28:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-19 06:28:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-19 06:28:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-19 06:28:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-19 06:28:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-19 06:28:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-19 06:28:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-19 06:33:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-19 06:33:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-19 06:33:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-19 06:33:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-19 06:33:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-19 06:33:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-19 06:33:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-19 06:33:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-19 06:33:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-19 06:33:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-19 06:33:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-19 06:33:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-19 06:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-19 06:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-19 06:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-19 06:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-19 06:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-19 06:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-19 06:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-19 06:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-19 06:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-19 06:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-19 06:38:20"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-19 06:38:20"}
+{"body":{"delivery":{"address":"main street 15","city":"tel aviv","email":"goodpersonh2o8686@gmail.com","fullName":"Good Man","zipCode":"99999"},"items":[],"notes":""},"errors":[{"field":"items","message":"Order must contain at least one item"}],"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mValidation failed\u001b[39m","timestamp":"2026-05-19 06:39:53"}
+{"body":{"delivery":{"address":"main street 15","city":"tel aviv","email":"bon@gmail.com","fullName":"bon","zipCode":"99999"},"items":[],"notes":""},"errors":[{"field":"items","message":"Order must contain at least one item"}],"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mValidation failed\u001b[39m","timestamp":"2026-05-19 06:41:42"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-19 06:42:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-19 06:42:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-19 06:42:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-19 06:42:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-19 06:42:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-19 06:42:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-19 06:42:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-19 06:42:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-19 06:42:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-19 06:42:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-19 06:42:06"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-19 06:42:06"}
+{"body":{"delivery":{"address":"main street 15","city":"tel aviv","email":"goodpersonh2o8686@gmail.com","fullName":"Good Man","zipCode":"99999"},"items":[],"notes":""},"errors":[{"field":"items","message":"Order must contain at least one item"}],"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mValidation failed\u001b[39m","timestamp":"2026-05-19 06:45:26"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-19 06:45:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-19 06:45:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-19 06:45:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-19 06:45:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-19 06:45:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-19 06:45:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-19 06:45:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-19 06:45:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-19 06:45:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-19 06:45:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-19 06:45:37"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-19 06:45:37"}
+{"body":{"delivery":{"address":"main street 15","city":"tel aviv","email":"bon@gmail.com","fullName":"bon","zipCode":"99999"},"items":[],"notes":""},"errors":[{"field":"items","message":"Order must contain at least one item"}],"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mValidation failed\u001b[39m","timestamp":"2026-05-19 06:46:35"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-19 06:46:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-19 06:46:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-19 06:46:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-19 06:46:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-19 06:46:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-19 06:46:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-19 06:46:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-19 06:46:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-19 06:46:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-19 06:46:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-19 06:46:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-19 06:46:50"}
+{"body":{"delivery":{"address":"main street 15","city":"tel aviv","email":"bon@gmail.com","fullName":"bon","zipCode":"99999"},"items":[],"notes":""},"errors":[{"field":"items","message":"Order must contain at least one item"}],"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mValidation failed\u001b[39m","timestamp":"2026-05-19 06:47:04"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-19 06:50:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-19 06:50:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-19 06:50:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-19 06:50:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-19 06:50:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-19 06:50:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-19 06:50:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-19 06:50:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-19 06:50:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-19 06:50:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-19 06:50:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-19 06:50:31"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-19 11:48:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Added missing column orders.payment_status\u001b[39m","timestamp":"2026-05-19 11:48:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-19 11:48:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-19 11:48:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-19 11:48:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-19 11:48:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-19 11:48:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-19 11:48:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-19 11:48:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-19 11:48:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-19 11:48:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-19 11:48:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-19 11:48:46"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-21 12:12:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-21 12:12:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-21 12:12:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-21 12:12:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-21 12:12:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-21 12:12:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-21 12:12:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-21 12:12:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-21 12:12:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-21 12:12:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-21 12:12:50"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-21 12:12:50"}
+{"body":{"delivery":{"address":"main street 15","city":"tel aviv","email":"bon@gmail.com","fullName":"bon","zipCode":"99999"},"items":[],"notes":""},"errors":[{"field":"items","message":"Order must contain at least one item"}],"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mValidation failed\u001b[39m","timestamp":"2026-05-21 12:15:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-21 12:22:13"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-21 12:22:13"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-21 12:22:13"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-21 12:22:13"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-21 12:22:13"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-21 12:22:13"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-21 12:22:13"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-21 12:22:13"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-21 12:22:13"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-21 12:22:13"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-21 12:22:13"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-21 12:22:13"}
+{"body":{"delivery":{"address":"main street 15","city":"tel aviv","email":"bon@gmail.com","fullName":"bon","zipCode":"99999"},"items":[],"notes":""},"errors":[{"field":"items","message":"Order must contain at least one item"}],"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mValidation failed\u001b[39m","timestamp":"2026-05-21 12:24:33"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-21 12:35:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-21 12:35:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-21 12:35:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-21 12:35:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-21 12:35:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-21 12:35:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-21 12:35:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-21 12:35:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-21 12:35:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-21 12:35:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-21 12:35:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-21 12:35:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-21 12:35:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-21 12:35:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-21 12:35:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-21 12:35:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-21 12:35:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-21 12:35:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-21 12:35:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-21 12:35:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-21 12:35:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-21 12:35:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-21 12:35:30"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-21 12:35:30"}
+{"body":{"delivery":{"address":"main street 15","city":"tel aviv","email":"bon@gmail.com","fullName":"bon","zipCode":"99999"},"items":[],"notes":""},"errors":[{"field":"items","message":"Order must contain at least one item"}],"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mValidation failed\u001b[39m","timestamp":"2026-05-21 12:38:40"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-21 13:01:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-21 13:01:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-21 13:01:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-21 13:01:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-21 13:01:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-21 13:01:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-21 13:01:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-21 13:01:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-21 13:01:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-21 13:01:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-21 13:01:56"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-21 13:01:56"}
+{"body":{"delivery":{"address":"main street 15","city":"tel aviv","email":"bon@gmail.com","fullName":"bon","zipCode":"99999"},"items":[],"notes":""},"errors":[{"field":"items","message":"Order must contain at least one item"}],"level":"\u001b[33mwarn\u001b[39m","message":"\u001b[33mValidation failed\u001b[39m","timestamp":"2026-05-21 13:02:07"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  MySQL connected\u001b[39m","timestamp":"2026-05-21 13:03:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅  Database schema ready\u001b[39m","timestamp":"2026-05-21 13:03:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m┌──────────────────────────────────────────────────┐\u001b[39m","timestamp":"2026-05-21 13:03:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  ☕  Starbucks Clone API  —  Ready                │\u001b[39m","timestamp":"2026-05-21 13:03:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m├──────────────────────────────────────────────────┤\u001b[39m","timestamp":"2026-05-21 13:03:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  URL:                http://localhost:4000\u001b[39m","timestamp":"2026-05-21 13:03:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  API base:           http://localhost:4000/api/v1\u001b[39m","timestamp":"2026-05-21 13:03:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Health check:       http://localhost:4000/api/v1/health\u001b[39m","timestamp":"2026-05-21 13:03:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Environment:        development\u001b[39m","timestamp":"2026-05-21 13:03:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  CORS origins:       http://localhost:5173\u001b[39m","timestamp":"2026-05-21 13:03:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m│  Node.js:            v22.13.1\u001b[39m","timestamp":"2026-05-21 13:03:41"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m└──────────────────────────────────────────────────┘\u001b[39m","timestamp":"2026-05-21 13:03:41"}
